@@ -1,0 +1,1 @@
+nuclei -t cisco.yaml -debug -u 177.154.158.202
